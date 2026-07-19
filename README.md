@@ -61,24 +61,31 @@ The model learns patterns from these features and predicts the quality of new fr
 ---
 
 ## Project Structure
-Fruit_Quality_Grader/ │ 
-├── dataset.csv 
-├── train_model.py 
-├── model.pkl 
-├── gui.py 
-├── requirements.txt 
-├── README.md 
-├── Fruit.png 
-├── Generate dataset.py 
-└── Prediction_history.csv
-└── screenshots
+```
+Fruit_Quality_Grader/
+
+│── dataset.csv
+│── train_model.py
+│── model.pkl
+│── gui.py
+│── requirements.txt
+│── README.md
+│── Fruit.png
+│── Generate dataset.py
+│── Prediction_history.csv
+```
+
 ---
 
 ## Installation
 
-Install required libraries:
-pip install -r requirements.txt
+Install the required libraries using:
 
+```
+py -m pip install -r requirements.txt
+```
+
+---
 ---
 
 ## How to Run
